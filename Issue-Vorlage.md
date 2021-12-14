@@ -1,0 +1,1 @@
+Bitte haltet euch so genau wie möglich an die Issue-Templates.
