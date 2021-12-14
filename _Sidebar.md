@@ -1,3 +1,3 @@
 Issue Vorlagen
-* [Bugreport]
-* [Feature Request]
+* [Bugreport](https://google.com)
+* [Feature Request](https://google.com)
