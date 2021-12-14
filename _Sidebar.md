@@ -1,3 +1,3 @@
 ## Issue Vorlagen
-* [Bugreport](https://google.com)
-* [Feature Request](https://google.com)
+* [Bugreport](https://github.com/NewU-RP/NewU-RP/wiki/Bugreport-Vorlage)
+* [Feature Request](https://github.com/NewU-RP/NewU-RP/wiki/Featurerequest-Vorlage)
